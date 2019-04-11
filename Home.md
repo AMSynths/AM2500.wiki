@@ -1,11 +1,12 @@
 # Welcome to the AM2500 wiki!
 
-This GitHub repository contains the documentation about the AMSynths 2500 analog sequencer that is a replica of the ARP 2500 synthesizer from 1970.
+This GitHub repository contains the documentation about the AMSynths 2500 analog synthesizer that is a replica of the ARP 2500 synthesizer from 1970.
 
-Documentation for each module contains:
-* Project Notes
-* AMSynths schematics and board layouts
-* Panel CAD files
+There is documentation and open source for each AMSynths module:
+* Short form Project Notes
+* Eagle CAD schematics and board layouts
+* Configuration and setup instructions
+* 5U Panel CAD files
 * Photographs of the completed modules
 
 The AMSynths website at https://amsynths.co.uk/home/my-synths/2500-rack/ contains more detail on the build status and outcomes and has links to the audio and video demos.
